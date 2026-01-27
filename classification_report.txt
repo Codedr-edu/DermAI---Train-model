@@ -1,0 +1,41 @@
+                                                                    precision    recall  f1-score   support
+
+                                           Acne And Rosacea Photos     0.9167    0.9296    0.9231       142
+Actinic Keratosis Basal Cell Carcinoma And Other Malignant Lesions     0.9485    0.9020    0.9247       245
+                                          Atopic Dermatitis Photos     0.9304    0.9386    0.9345       114
+                                                    Ba  Cellulitis     0.9615    0.9804    0.9709        51
+                                                       Ba Impetigo     1.0000    1.0000    1.0000        26
+                                                            Benign     0.9536    0.9664    0.9600       149
+                                            Bullous Disease Photos     0.8679    0.9109    0.8889       101
+                Cellulitis Impetigo And Other Bacterial Infections     0.9756    0.9302    0.9524        86
+                                                     Eczema Photos     0.8900    0.8856    0.8878       201
+                                      Exanthems And Drug Eruptions     0.8788    0.9667    0.9206        90
+                                                   Fu Athlete Foot     1.0000    1.0000    1.0000        22
+                                                    Fu Nail Fungus     1.0000    1.0000    1.0000        62
+                                                       Fu Ringworm     1.0000    1.0000    1.0000        16
+                 Hair Loss Photos Alopecia And Other Hair Diseases     0.9273    1.0000    0.9623        51
+                                                            Heathy     0.9867    1.0000    0.9933        74
+                                  Herpes Hpv And Other Stds Photos     0.9381    0.9464    0.9422       112
+                      Light Diseases And Disorders Of Pigmentation     0.8833    0.9138    0.8983       116
+                        Lupus And Other Connective Tissue Diseases     0.9072    0.9362    0.9215        94
+                                                         Malignant     0.9600    0.9536    0.9568       151
+                               Melanoma Skin Cancer Nevi And Moles     0.8148    0.9429    0.8742        70
+                                Nail Fungus And Other Nail Disease     0.9453    0.9380    0.9416       129
+                                        Pa Cutaneous Larva Migrans     1.0000    1.0000    1.0000        21
+                    Poison Ivy Photos And Other Contact Dermatitis     0.8788    0.9206    0.8992        63
+             Psoriasis Pictures Lichen Planus And Related Diseases     0.7871    0.7871    0.7871       155
+                                                            Rashes     0.9953    0.9767    0.9859       215
+             Scabies Lyme Disease And Other Infestations And Bites     0.9773    0.9556    0.9663        90
+                      Seborrheic Keratoses And Other Benign Tumors     0.8506    0.8506    0.8506       154
+                                                  Systemic Disease     0.8833    0.9217    0.9021       115
+            Tinea Ringworm Candidiasis And Other Fungal Infections     0.9301    0.8160    0.8693       163
+                                                   Urticaria Hives     0.9565    0.8800    0.9167        25
+                                                   Vascular Tumors     0.9423    0.9333    0.9378       105
+                                                 Vasculitis Photos     0.9149    0.9247    0.9198        93
+                                                     Vi Chickenpox     1.0000    1.0000    1.0000        14
+                                                       Vi Shingles     0.8889    1.0000    0.9412        16
+                        Warts Molluscum And Other Viral Infections     0.9091    0.8594    0.8835       128
+
+                                                          accuracy                         0.9211      3459
+                                                         macro avg     0.9314    0.9391    0.9346      3459
+                                                      weighted avg     0.9220    0.9211    0.9210      3459
